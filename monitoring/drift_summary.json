@@ -1,95 +1,95 @@
 {
-  "run_date": "2026-12-10",
+  "run_date": "2026-12-11",
   "window": {
-    "start": "2026-12-03",
-    "end": "2026-12-10"
+    "start": "2026-12-04",
+    "end": "2026-12-11"
   },
   "skill": {
-    "scored_points": 14503,
-    "mae": 11.183,
-    "persistence_mae": 12.56,
+    "scored_points": 14047,
+    "mae": 10.63,
+    "persistence_mae": 12.533,
     "by_pollutant": {
       "CO": {
-        "mae": 0.114,
-        "persistence_mae": 0.103
+        "mae": 0.098,
+        "persistence_mae": 0.094
       },
       "NO2": {
-        "mae": 9.534,
-        "persistence_mae": 12.475
+        "mae": 9.012,
+        "persistence_mae": 12.745
       },
       "O3": {
-        "mae": 16.737,
-        "persistence_mae": 19.038
+        "mae": 16.498,
+        "persistence_mae": 19.728
       },
       "PM10": {
-        "mae": 10.29,
-        "persistence_mae": 11.26
+        "mae": 9.655,
+        "persistence_mae": 10.932
       },
       "PM2.5": {
-        "mae": 8.722,
-        "persistence_mae": 8.424
+        "mae": 7.953,
+        "persistence_mae": 7.812
       }
     }
   },
   "drift": {
     "dataset_drift": true,
-    "drift_share": 0.5555555555555556,
-    "n_drifted": 5,
+    "drift_share": 0.6666666666666666,
+    "n_drifted": 6,
     "n_columns": 9,
     "reference_rows": 7180,
-    "current_rows": 15998,
+    "current_rows": 15491,
     "columns": {
       "valeur": {
         "method": "Wasserstein distance (normed)",
-        "score": 0.16413667371654803,
+        "score": 0.1390749249012341,
         "threshold": 0.1,
         "drifted": true
       },
       "lag_1": {
         "method": "Wasserstein distance (normed)",
-        "score": 0.1724351546343241,
+        "score": 0.14839907656547616,
         "threshold": 0.1,
         "drifted": true
       },
       "lag_24": {
         "method": "Wasserstein distance (normed)",
-        "score": 0.18806460180998355,
+        "score": 0.17394926271397534,
         "threshold": 0.1,
         "drifted": true
       },
       "rolling_3": {
         "method": "Wasserstein distance (normed)",
-        "score": 0.18280403984980523,
+        "score": 0.15756051400066187,
         "threshold": 0.1,
         "drifted": true
       },
       "hour": {
         "method": "Wasserstein distance (normed)",
-        "score": 0.021228249061810894,
+        "score": 0.03878006331360125,
         "threshold": 0.1,
         "drifted": false
       },
       "weekday": {
         "method": "Wasserstein distance (normed)",
-        "score": 0.09844659531540047,
+        "score": 0.10440243695515056,
         "threshold": 0.1,
-        "drifted": false
+        "drifted": true
       },
       "prediction": {
         "method": "Wasserstein distance (normed)",
-        "score": 0.19332562268464432,
+        "score": 0.16646805979902662,
         "threshold": 0.1,
         "drifted": true
       },
       "Polluant": {
         "method": "Jensen-Shannon distance",
-        "score": 0.016604781973664138,
+        "score": 0.018120429606610255,
         "threshold": 0.1,
         "drifted": false
       },
       "code site": {
         "method": "Jensen-Shannon distance",
-        "score": 0.056608308063975155,
+        "score": 0.06572915318781322,
         "threshold": 0.1,
         "drifted": false
       }
