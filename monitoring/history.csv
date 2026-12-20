@@ -51,3 +51,4 @@ run_date,current_rows,drift_share,dataset_drift,mae,persistence_mae
 2026-12-17,15420,0.0,False,9.432,12.833
 2026-12-18,15432,0.0,False,9.616,12.281
 2026-12-19,15277,0.0,False,9.557,12.477
+2026-12-20,15261,0.0,False,9.376,12.056
